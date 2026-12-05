@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\calculadora.h.obj",
+            "outputs": [
+                "C:\\Users\\braul\\3er-PARCIAL\\el Menu\\el Menu\\x64\\Debug\\vc145.pdb",
+                "x64\\Debug\\",
+                "C:\\Users\\braul\\3er-PARCIAL\\el Menu\\el Menu\\x64\\Debug\\calculadora.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "calculadora.h",
+                    "source-path": "c:\\users\\braul\\3er-parcial\\el menu\\el menu\\calculadora.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

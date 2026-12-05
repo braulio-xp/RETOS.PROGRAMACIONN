@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\braul\\3er-PARCIAL\\el Menu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B7742A0E-152A-4235-90BF-6D9F489258EF}|el Menu\\el Menu.vcxproj|C:\\Users\\braul\\3er-PARCIAL\\el Menu\\el Menu\\el Menu.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B7742A0E-152A-4235-90BF-6D9F489258EF}|el Menu\\el Menu.vcxproj|solutionrelative:el Menu\\el Menu.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "el Menu.cpp",
+              "DocumentMoniker": "C:\\Users\\braul\\3er-PARCIAL\\el Menu\\el Menu\\el Menu.cpp",
+              "RelativeDocumentMoniker": "el Menu\\el Menu.cpp",
+              "ToolTip": "C:\\Users\\braul\\3er-PARCIAL\\el Menu\\el Menu\\el Menu.cpp",
+              "RelativeToolTip": "el Menu\\el Menu.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-05T03:05:22.817Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

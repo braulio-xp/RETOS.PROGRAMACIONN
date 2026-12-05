@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="despluegar con desplegar y liberar/despluegar con desplegar y liberar.vcxproj" />
+</Solution>

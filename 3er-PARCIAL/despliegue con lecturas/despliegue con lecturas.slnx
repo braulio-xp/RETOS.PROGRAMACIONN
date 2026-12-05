@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="despliegue con lecturas/despliegue con lecturas.vcxproj" Id="d71d6eb5-dac1-4297-b4e6-6b29edc47695" />
+</Solution>

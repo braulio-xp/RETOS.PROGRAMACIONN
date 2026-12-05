@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\despluegar con desplegar y liberar.obj",
+            "outputs": [
+                "x64\\Debug\\despluegar con desplegar y liberar.cpp.obj.dt.module.json",
+                "x64\\Debug\\despluegar con desplegar y liberar.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

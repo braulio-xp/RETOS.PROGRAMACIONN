@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\calculadora.obj",
+            "outputs": [
+                "x64\\Debug\\calculadora.h_9D17C24842245556.ifc.dt.module.json",
+                "x64\\Debug\\calculadora.h_9D17C24842245556.ifc.dt.d.json",
+                "x64\\Debug\\calculadora.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\braul\\3er-PARCIAL\\el Menu\\el Menu\\calculadora.h",
+                    "source-path": "c:\\users\\braul\\3er-parcial\\el menu\\el menu\\calculadora.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
